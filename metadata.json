@@ -1,0 +1,6 @@
+{
+  "name": "Ayan AI",
+  "description": "AI Voice Generator and Text-to-Speech platform with realistic multi-language voices, audio controls, playback, user dashboard, subscriptions, and admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

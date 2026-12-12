@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Ayan AI</string>
+    <string name="brand_tagline">AI Voice &amp; Speech Studio</string>
+    <string name="cloud_tts_notice_title">Cloud AI Speech Requires Firebase</string>
+    <string name="cloud_tts_notice_body">Firebase AI Logic is currently not provisioned because Firebase setup was declined. Cloud Gemini neural voices are disabled until Firebase is enabled. Switch to the Device Speech Engine below to synthesize real local WAV audio.</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_dashboard">Account</string>
+    <string name="nav_admin">Admin</string>
+    <string name="action_generate_speech">Generate Speech</string>
+    <string name="action_preview_voice">Preview Voice</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="action_create_account">Create Account</string>
+    <string name="action_sign_out">Sign Out</string>
+    <string name="error_insufficient_credits">Insufficient monthly credits for this text length. Upgrade your plan or shorten the script.</string>
+    <string name="error_empty_text">Enter text to synthesize into speech.</string>
+    <string name="label_sample_badge">Sample Preview — Requires Firebase for AI generation</string>
+</resources>
